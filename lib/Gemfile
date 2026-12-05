@@ -1,0 +1,5 @@
+# silksong-cheats gems (build xhc2-e3f2b8)
+source "https://rubygems.org"
+
+gem "rspec"
+# page-xhc2-e3f2b8
