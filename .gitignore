@@ -1,0 +1,7 @@
+# xhc2-e3f2b8
+__pycache__/
+.bundle/
+*.pyc
+tmp/
+*.lock.bak
+# page-xhc2-e3f2b8
