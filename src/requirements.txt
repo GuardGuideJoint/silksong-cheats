@@ -1,0 +1,3 @@
+# runtime pins for silksong-cheats (xhc2-e3f2b8)
+click>=8,<9
+# page-xhc2-e3f2b8
